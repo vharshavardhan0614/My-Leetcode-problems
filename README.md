@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 ## Enumeration
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Prefix Sum
 |  |
@@ -50,4 +52,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
+## Hash Table
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
