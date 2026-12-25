@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -61,4 +62,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
