@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -74,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/vharshavardhan0614/My-Leetcode-problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
